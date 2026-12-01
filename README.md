@@ -7,7 +7,6 @@ BasketShopping is a backend-focused e-commerce basket management system built wi
 It simulates real-world shopping cart workflows including product selection, basket management, and user-based operations.
 
 ---
-
 ## 🚀 Overview
 
 This system provides a scalable and modular backend for managing user shopping baskets in an e-commerce environment.
