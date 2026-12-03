@@ -1,5 +1,3 @@
-
-
 # BasketShopping - E-Commerce Basket Management System
 
 BasketShopping is a backend-focused e-commerce basket management system built with **.NET 9.0** and Clean Architecture principles.
