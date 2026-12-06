@@ -10,7 +10,6 @@ It simulates real-world shopping cart workflows including product selection, bas
 This system provides a scalable and modular backend for managing user shopping baskets in an e-commerce environment.
 
 It is designed to reflect production-level backend design patterns.
-
 ---
 ## 🏗️ Architecture
 The project is built using **Clean Architecture**:
